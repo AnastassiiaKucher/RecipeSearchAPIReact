@@ -24,7 +24,6 @@ video {
   padding: 40px 20px;
 }
 
-/* затемнение поверх видео */
 .App::before {
   content: "";
   position: fixed;
